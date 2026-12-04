@@ -1,5 +1,5 @@
 """Map teaching stores and inventory desk operations to the service roles."""
-from domain import calibrations, catalog, custody, retrieval, teaching
+from domain import calibrations, catalog, custody, editions, retrieval, teaching
 
 ADMIN = ("admin",)
 DESK = ("admin","operator")
@@ -29,7 +29,13 @@ OPERATIONS = {
     "reconcile":(custody.reconcile,ADMIN),
     "custody-statement":(custody.statement,DESK),
     "tray-manifest":(custody.tray_manifest,DESK),
+    "edition-publish":(editions.publish,ADMIN),
+    "edition-status":(editions.status,EVERYONE),
+    "edition-manifest":(editions.manifest,EVERYONE),
+    "edition-record":(editions.record,EVERYONE),
+    "edition-removals":(editions.removals,EVERYONE),
 }
 
 NO_REPLAY = {"inventory-card","calibration-transcript","lesson-brief","retrieve","sheet","custody-statement",
-             "calibration-drift","instructor-calendar","tray-manifest"}
+             "calibration-drift","instructor-calendar","tray-manifest",
+             "edition-status","edition-manifest","edition-record","edition-removals"}
