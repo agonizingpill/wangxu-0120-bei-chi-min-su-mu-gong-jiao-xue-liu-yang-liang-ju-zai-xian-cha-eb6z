@@ -1,0 +1,5 @@
+[
+  {"card":"CAL-DEPTH","tool":"TOOL-DEPTH","seal":"SEAL-DEPTH","measured":"2026-11-20","expires":"2027-01-30","assessor":"Wu Bench","points":[{"expected":0,"observed":0.05},{"expected":50,"observed":50.04},{"expected":100,"observed":100.06}]},
+  {"card":"CAL-OLD","tool":"TOOL-OLD","seal":"SEAL-OLD","measured":"2026-11-02","expires":"2027-02-01","assessor":"Lin Bench","points":[{"expected":0,"observed":0},{"expected":35,"observed":35.05},{"expected":80,"observed":80.05}]},
+  {"card":"CAL-MORTISE","tool":"TOOL-MORTISE","seal":"SEAL-MORTISE","measured":"2026-09-01","expires":"2026-12-01","assessor":"Wu Bench","points":[{"expected":0,"observed":0.03},{"expected":80,"observed":80.02},{"expected":160,"observed":160.03}]}
+]

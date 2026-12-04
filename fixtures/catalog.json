@@ -1,0 +1,6 @@
+[
+  {"code":"TOOL-DEPTH","title":"Box depth gauge","tray":"TRAY-A","kind":"gauge","low_mm":0,"high_mm":100,"precision_mm":0.2,"seal":"SEAL-DEPTH","controlled":false,"features":["depth","marking"],"synonyms":["rabbet","scribe"]},
+  {"code":"TOOL-OLD","title":"Folk rabbet gauge","tray":"TRAY-Z","kind":"depth gauge","low_mm":0,"high_mm":80,"precision_mm":0.2,"seal":"SEAL-OLD","controlled":true,"features":["depth","marking"],"synonyms":["ledge","scribe"]},
+  {"code":"TOOL-MORTISE","title":"Mortise depth stand","tray":"TRAY-N","kind":"stop gauge","low_mm":0,"high_mm":160,"precision_mm":0.1,"seal":"SEAL-MORTISE","controlled":false,"features":["depth","marking"],"synonyms":["mortise","stop"]},
+  {"code":"TOOL-ANGLE","title":"Rabbet angle frame","tray":"TRAY-Q","kind":"angle block","low_mm":0,"high_mm":90,"precision_mm":0.2,"seal":"SEAL-ANGLE","controlled":false,"features":["angle","marking"],"synonyms":["bevel","mitre"]}
+]

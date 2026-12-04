@@ -1,0 +1,11 @@
+{
+  "badges":[
+    {"badge":"BADGE-MEI","label":"Mei Tang","authorized_until":"2027-02-15","accredited":true},
+    {"badge":"BADGE-JIA","label":"Jia Feng","authorized_until":"2027-01-10","accredited":false}
+  ],
+  "lessons":[
+    {"code":"LESSON-DEPTH","badge":"BADGE-MEI","topic":"Depth marking on box rebates","room":"SHOP-MAIN","day":"2026-12-20","offsite":false,"features":["depth","marking"]},
+    {"code":"LESSON-TRAVEL","badge":"BADGE-MEI","topic":"Portable marking demonstration","room":"SHOP-RAIN","day":"2026-12-20","offsite":true,"features":["depth","marking"]},
+    {"code":"LESSON-START","badge":"BADGE-JIA","topic":"First depth markings","room":"SHOP-MAIN","day":"2026-12-20","offsite":false,"features":["depth","marking"]}
+  ]
+}
